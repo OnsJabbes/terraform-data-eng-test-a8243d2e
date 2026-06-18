@@ -1,0 +1,13 @@
+aws_region                 = "us-east-1"
+project_name               = "s3-glue-rds"
+s3_bucket_base_name_input  = "input-bucket"
+s3_bucket_base_name_scripts = "scripts-bucket"
+s3_bucket_base_name_temp   = "temp-bucket"
+s3_bucket_base_name_output = "output-bucket"
+s3_bucket_base_name_rds_load = "rds-load-bucket"
+s3_bucket_base_name_glue_runtime = "glue-runtime-bucket"
+rds_instance_class         = "db.t3.micro"
+rds_allocated_storage      = 20
+rds_db_name                = "appdb"
+rds_username               = "postgresadmin"
+rds_password               = "ChangeMe123456!"
